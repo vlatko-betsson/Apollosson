@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "types": [
+      "node"
+    ],
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "rootDirs": [
+      "node_modules/mobilewright/dist",
+      "node_modules/mobilewright/src",
+      "node_modules/@mobilewright/core/dist",
+      "node_modules/@mobilewright/core/src",
+      "node_modules/@mobilewright/test/dist",
+      "node_modules/@mobilewright/test/src",
+      "node_modules/@mobilewright/protocol/dist",
+      "node_modules/@mobilewright/protocol/src"
+    ]
+  },
+  "include": [
+    "configs/**/*.ts",
+    "fixtures/**/*.ts",
+    "tests/**/*.ts",
+    "scripts/**/*.ts",
+    "pages/**/*.ts",
+    "support/**/*.ts"
+  ]
+}

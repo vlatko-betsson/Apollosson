@@ -1,0 +1,20 @@
+{
+  "name": "mobilewright-poc",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "mobilewright test --config=configs/mobilewright.config.ts",
+    "debug:browserstack": "DEVICE=browserstack npm test -- --workers=1 --retries=0 --timeout=180000",
+    "register": "playwright test --config=configs/register.config.ts",
+    "doctor": "mobilewright doctor",
+    "devices": "mobilewright devices",
+    "report": "mobilewright show-report"
+  },
+  "devDependencies": {
+    "@browserstack/mobilewright": "0.2.0",
+    "@mobilewright/test": "0.0.73",
+    "@types/node": "^26.6.12",
+    "mobilewright": "0.0.73",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

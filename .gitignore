@@ -1,0 +1,15 @@
+# mobilewright
+node_modules/
+/test-results/
+/playwright-report/
+/mobilewright-report/
+
+# local app builds (keep placeholders out of git if large)
+/apps/**/*.ipa
+/apps/**/*.apk
+/apps/**/*.app
+
+.DS_Store
+*.log
+.env
+.env.local
